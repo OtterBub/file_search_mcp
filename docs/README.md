@@ -14,6 +14,11 @@
 - [PRD-Language-Recommendation.md](PRD-Language-Recommendation.md): 언어/SDK 추천 리포트
 - [PRD-Distribution-Review.md](PRD-Distribution-Review.md): 외부 배포 관점 언어 검토 리포트
 
+## TypeScript 구현 가이드
+
+- [TS-Project-Guide.md](TS-Project-Guide.md): TypeScript 프로젝트 구성/구현 가이드
+- [TS-Runbook.md](TS-Runbook.md): 실행/테스트/Inspector 런북
+
 ## 용어
 
 - **mtime**: 파일의 “마지막 수정 시간”(last modified time)

@@ -1,4 +1,3 @@
-```markdown
 # TypeScript 프로젝트 가이드 — File Time Search MCP
 
 이 문서는 [PRD-FileTimeSearch-MCP.md](PRD-FileTimeSearch-MCP.md), [PRD-API.md](PRD-API.md)를 기반으로 **TypeScript + @modelcontextprotocol/sdk**로 MCP 서버를 구현/운영하기 위한 실행 가이드입니다.
@@ -202,5 +201,3 @@ SDK 업그레이드 후 `zod` 버전이 중복 설치되면 발생할 수 있습
 ## 9. 다음 문서
 
 - 실행/테스트/Inspector 사용법: [TS-Runbook.md](TS-Runbook.md)
-
-```

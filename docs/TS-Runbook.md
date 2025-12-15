@@ -1,4 +1,3 @@
-```markdown
 # TypeScript 런북 — 실행/테스트/Inspector
 
 이 문서는 TypeScript 구현체를 실제로 실행하고, MCP Inspector로 `fs.search_by_time` 도구를 검증하는 방법을 정리합니다.
@@ -181,5 +180,3 @@ Inspector UI에서:
   - `dist/*.js`가 포함되도록 `files` 필드/`npmignore` 설정
   - 실행형으로 만들면 `bin` 엔트리와 shebang(예: `#!/usr/bin/env node`) 고려
 - 단일 실행 파일 배포가 목표라면 [PRD-Distribution-Review.md](PRD-Distribution-Review.md)의 권장안을 참고
-
-```
