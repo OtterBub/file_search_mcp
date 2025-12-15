@@ -11,6 +11,8 @@
 - [PRD-API.md](PRD-API.md): MCP Tools/API 계약(입력/출력 스키마, 에러 정책, 예시)
 - [PRD-ImplementationNotes.md](PRD-ImplementationNotes.md): 구현 시 고려사항(Windows 생성시간, 보안, 성능, 경계 조건)
 - [PRD-TestPlan.md](PRD-TestPlan.md): 테스트/검증 계획 및 수용 기준
+- [PRD-Language-Recommendation.md](PRD-Language-Recommendation.md): 언어/SDK 추천 리포트
+- [PRD-Distribution-Review.md](PRD-Distribution-Review.md): 외부 배포 관점 언어 검토 리포트
 
 ## 용어
 
