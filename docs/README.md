@@ -1,5 +1,7 @@
 # File Time Search MCP — PRD 문서 묶음
 
+> **For AI Agents**: Please refer to **[AI_CONTEXT.md](AI_CONTEXT.md)** first for a consolidated overview, critical constraints, and documentation map.
+
 이 폴더는 **파일의 최근 수정 날짜(Modified Time)** 및 **생성 날짜(Created/Birth Time)** 기준으로 검색할 수 있는 MCP(Model Context Protocol) 서버를 만들기 위한 PRD 문서입니다.
 
 - 최신 MCP 스펙(Protocol Revision **2025-11-25**) 기준으로 작성했습니다.
