@@ -18,6 +18,7 @@
 
 - [TS-Project-Guide.md](TS-Project-Guide.md): TypeScript 프로젝트 구성/구현 가이드
 - [TS-Runbook.md](TS-Runbook.md): 실행/테스트/Inspector 런북
+- [TS-Implementation-Plan.md](TS-Implementation-Plan.md): TypeScript 구현 마일스톤/체크리스트
 
 ## 용어
 
