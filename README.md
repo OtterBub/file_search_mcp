@@ -44,3 +44,51 @@ npm test
 ## Documentation
 
 See [docs/README.md](docs/README.md) for detailed documentation.
+
+## AI Agent Configuration (Claude Desktop)
+
+To use this tool with Claude Desktop, you need to configure the `claude_desktop_config.json` file.
+
+### 1. Build the Project
+
+First, ensure the project is built:
+
+```bash
+npm run build
+```
+
+### 2. Edit Configuration
+
+Open or create the configuration file:
+
+- **Windows**: `%APPDATA%\Claude\claude_desktop_config.json`
+- **macOS**: `~/Library/Application Support/Claude/claude_desktop_config.json`
+
+Add the following configuration (replace paths with your actual paths):
+
+```json
+{
+  "mcpServers": {
+    "file-search": {
+      "command": "node",
+      "args": [
+        "D:/1.playground_ai/file_search_mcp/dist/stdio.js"
+      ],
+      "env": {
+        "ALLOW_ROOTS": "D:/1.playground_ai/file_search_mcp",
+        "DEFAULT_ROOT": "D:/1.playground_ai/file_search_mcp"
+      }
+    }
+  }
+}
+```
+
+> **Note**: `ALLOW_ROOTS` is required. It defines the directories the AI is allowed to search. You can specify multiple paths separated by commas (or semicolons on Windows).
+
+### 3. Usage Examples
+
+Once configured and Claude Desktop is restarted, you can ask questions like:
+
+- "Find all markdown files modified in the last 24 hours."
+- "Search for files created between 2024-01-01 and 2024-02-01 in the src folder."
+- "List the top 10 most recently modified files."
