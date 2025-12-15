@@ -28,7 +28,7 @@
 
 ### 3.2 경계 조건
 
-- TC-10: `from == to`일 때 결과 0 또는 정책상 오류(정의된 정책대로)
+- TC-10: `from == to`일 때 **성공(`isError=false`)** 이며 결과 0개(`matches=[]`, `nextCursor=null`)
 - TC-11: `from > to`일 때 `isError=true`로 유효성 에러
 - TC-12: `limit=1`에서 `nextCursor`가 세팅되고 다음 페이지 호출 시 2번째 항목이 나옴
 - TC-13: `sort=time_asc`와 `sort=time_desc`의 역순 관계 확인
@@ -38,13 +38,15 @@
 - TC-20: `glob=**/*.md`가 md만 반환
 - TC-21: `includeDirectories=true`에서 디렉터리 포함
 - TC-22: `recursive=false`에서 1레벨만
-- TC-23: `maxDepth=0`에서 시작 경로만(파일이면 파일, 디렉터리면 그 자체 정책 확인)
+- TC-23: `recursive=true`, `maxDepth=0`에서 **시작 경로 자체만**
+  - 시작 경로가 디렉터리이면: 하위 항목은 반환되지 않음. `includeDirectories=true`일 때만 그 디렉터리 1개가 결과에 포함될 수 있음
+  - 시작 경로가 파일이면: `includeFiles=true`일 때만 그 파일 1개가 결과에 포함될 수 있음
 
 ### 3.4 보안
 
-- TC-30: `path=..` 또는 `path`에 traversal 시도 → 반드시 거부(`isError=true` 또는 프로토콜 에러 정책에 맞춤)
-- TC-31: 허용 루트 밖 `root` 지정 → 거부
-- TC-32: symlink를 통해 루트 밖으로 나가는 케이스 → 거부
+- TC-30: `path=..` 또는 `path`에 traversal 시도 → 반드시 거부(**tool 실행 에러: `isError=true`**, ErrorCode 권장: `PathTraversalDetected`)
+- TC-31: 허용 루트 밖 `root` 지정 → 반드시 거부(**tool 실행 에러: `isError=true`**, ErrorCode 권장: `RootNotAllowed`)
+- TC-32: symlink/reparse point를 통해 루트 밖으로 나가는 케이스 → 반드시 거부(**tool 실행 에러: `isError=true`**, ErrorCode 권장: `SymlinkEscapeDetected`)
 
 ### 3.5 스키마/호환
 

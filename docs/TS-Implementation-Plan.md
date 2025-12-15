@@ -72,8 +72,8 @@
   - `mtimeMs`(수정) / `birthtimeMs`(생성) 읽기
   - Windows/FS 특성에 대한 주의 메시지 문서화(이미 PRD에 있음)
 - [ ] `src/core/timeRange.ts`
-  - `from/to` 파싱(ISO 또는 epoch ms 정책 확정)
-  - 포함/배제 규칙 확정(예: from/to 포함)
+  - `from/to` 파싱(v0: ISO 8601 date-time 문자열만, [PRD-v0-Policy.md](PRD-v0-Policy.md) 준수)
+  - 경계 규칙 고정: `from` inclusive, `to` exclusive
 
 **완료 기준**
 - [ ] `created`/`modified` 모두 동작

@@ -134,12 +134,14 @@ PRD 요구사항을 TS/Zod로 옮기면 대략 아래 형태가 됩니다(요약
 
 - `root`: 검색 루트(허용된 경로 하위만)
 - `timeField`: `"modified" | "created"`
-- `from`, `to`: ISO-8601 문자열 또는 epoch ms
+- `from`, `to`: ISO 8601 date-time 문자열(타임존 포함)만(v0)
 - `glob`: 예 `"**/*.md"`
 - `recursive`: boolean
 - `sort`: `"time_desc" | "time_asc"` (+ tie-breaker path)
 - `limit`: number
 - `cursor`: string (페이지네이션)
+
+> 참고: v0는 [PRD-v0-Policy.md](PRD-v0-Policy.md)에 따라 `from/to`를 **ISO 8601 date-time 문자열만** 허용합니다. epoch ms 지원은 v1 옵션으로 분리하는 것을 권장합니다.
 
 > Windows “created time”은 Node의 `stat.birthtime/birthtimeMs`를 사용합니다. 파일시스템에 따라 의미/정확도가 다를 수 있어 [PRD-ImplementationNotes.md](PRD-ImplementationNotes.md)의 경고를 따르세요.
 

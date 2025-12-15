@@ -14,11 +14,24 @@
 - [PRD-Language-Recommendation.md](PRD-Language-Recommendation.md): 언어/SDK 추천 리포트
 - [PRD-Distribution-Review.md](PRD-Distribution-Review.md): 외부 배포 관점 언어 검토 리포트
 
+## 문서 리뷰
+
+- [Docs-Sufficiency-Review.md](Docs-Sufficiency-Review.md): 다른 AI Agent 관점의 문서 충분성/미결정 사항 점검
+
+## 보충 문서(v0 정책 고정)
+
+- [PRD-v0-Policy.md](PRD-v0-Policy.md): 미결정 사항을 v0 정책으로 고정(allowRoots/path/glob/cursor/정렬/제한)
+- [PRD-Defaults-v0.md](PRD-Defaults-v0.md): v0 기본값/상한(guardrails) 테이블
+- [PRD-ErrorCodes-v0.md](PRD-ErrorCodes-v0.md): tool 실행 에러 코드/메시지 표준
+- [PRD-Examples-v0.md](PRD-Examples-v0.md): cursor 포함 예시/unknown time/디렉터리 포함 예시
+
 ## TypeScript 구현 가이드
 
 - [TS-Project-Guide.md](TS-Project-Guide.md): TypeScript 프로젝트 구성/구현 가이드
 - [TS-Runbook.md](TS-Runbook.md): 실행/테스트/Inspector 런북
 - [TS-Implementation-Plan.md](TS-Implementation-Plan.md): TypeScript 구현 마일스톤/체크리스트
+
+> v0 주의: `from/to`는 ISO 8601 date-time 문자열만 허용합니다([PRD-v0-Policy.md](PRD-v0-Policy.md)). 실행 전 `ALLOW_ROOTS` 설정은 [TS-Runbook.md](TS-Runbook.md)의 “0. v0 환경변수 설정”을 참고하세요.
 
 ## 용어
 

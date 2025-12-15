@@ -4,6 +4,30 @@
 
 ---
 
+## 0. v0 환경변수 설정(필수)
+
+v0 정책은 [PRD-v0-Policy.md](PRD-v0-Policy.md)에 따라 **허용 루트(allowed roots)를 환경변수로 공급**하는 방식을 고정합니다.
+
+- `ALLOW_ROOTS` (필수): 하나 이상의 루트 경로 목록(`;` 또는 `,`로 구분)
+- `DEFAULT_ROOT` (선택): `root` 생략 시 사용할 기본 루트
+
+### 0.1 PowerShell(pwsh) 예시
+
+```powershell
+# 예: 단일 루트
+$env:ALLOW_ROOTS = "D:\\1.playground_ai\\file_search_mcp"
+$env:DEFAULT_ROOT = "D:\\1.playground_ai\\file_search_mcp"
+
+# 예: 여러 루트(세미콜론 구분)
+# $env:ALLOW_ROOTS = "D:\\work\\a;D:\\work\\b"
+```
+
+### 0.2 입력 시간 형식(v0 주의)
+
+`fs.search_by_time`의 `from/to`는 v0에서 **ISO 8601 date-time 문자열만** 허용합니다(예: `2025-12-15T00:00:00Z`, `2025-12-15T09:00:00+09:00`).
+
+---
+
 ## 1. 실행 모드 선택
 
 TypeScript SDK는 대표적으로 다음 2가지 전송을 권장합니다.
