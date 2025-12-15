@@ -1,8 +1,14 @@
 {
-  "name": "file_search_mcp",
+  "name": "file-search-mcp",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "bin": {
+    "file-search-mcp": "./dist/stdio.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "main": "dist/index.js",
   "directories": {
     "doc": "docs"
   },
@@ -12,7 +18,8 @@
     "dev:http": "tsx src/http.ts",
     "build": "tsc -p .",
     "start:stdio": "node dist/stdio.js",
-    "start:http": "node dist/http.js"
+    "start:http": "node dist/http.js",
+    "prepublishOnly": "npm run build"
   },
   "keywords": [],
   "author": "",

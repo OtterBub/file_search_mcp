@@ -16,6 +16,15 @@ An MCP server that provides file searching capabilities based on modification or
 npm install
 ```
 
+## Usage with npx
+
+You can run this server directly using npx:
+
+```bash
+export ALLOW_ROOTS=/path/to/search
+npx file-search-mcp
+```
+
 ## Usage
 
 ### Environment Variables
